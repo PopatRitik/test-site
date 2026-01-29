@@ -1,0 +1,367 @@
+## Self-Healing Playwright Agent - Complete Workflow
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                           USER INPUT                                        │
+│  python main.py --script broken_selector.py                                 │
+│                 --url "https://demo.playwright.dev/todomvc"                 │
+│                 --goal "Add a todo item"                                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         1. INITIALIZATION                                   │
+│  main.py → PlaywrightHealingAgent.run()                                    │
+│                                                                             │
+│  • Parse CLI arguments (script, url, goal, max-iterations)                  │
+│  • Validate Azure OpenAI credentials from .env                              │
+│  • Create report directory: reports/2026-01-29_144118/                      │
+│  • Load script content from file                                            │
+│  • Save original_script.py to report folder                                 │
+│  • Initialize BrowserManager (Playwright wrapper)                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                      2. BROWSER STARTUP                                     │
+│  BrowserManager.start()                                                     │
+│                                                                             │
+│  • Launch Chromium browser (headless=False, slow_mo=500ms)                  │
+│  • Create browser context with viewport 1280x720                            │
+│  • Create new page                                                          │
+│  • Attach event listeners:                                                  │
+│    - page.on("console") → capture browser console logs                      │
+│    - page.on("pageerror") → capture JS errors                               │
+│    - page.on("requestfailed") → capture network failures                    │
+│  • Set default timeouts (30s actions, 60s navigation)                       │
+│                                                                             │
+│  [Browser window opens - user can watch]                                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    3. LANGGRAPH AGENT INITIALIZATION                        │
+│  create_agent_graph()                                                       │
+│                                                                             │
+│  Create state graph with:                                                   │
+│  • Nodes: agent, tools, check_goal                                          │
+│  • State: script, url, goal, iteration, messages, error_history, etc.       │
+│                                                                             │
+│  Initial State:                                                             │
+│  {                                                                          │
+│    "original_script": "async def run(page): ...",                           │
+│    "current_script": "async def run(page): ...",                            │
+│    "url": "https://demo.playwright.dev/todomvc",                            │
+│    "goal": "Add a todo item",                                               │
+│    "iteration": 1,                                                          │
+│    "max_iterations": 10,                                                    │
+│    "messages": [],                                                          │
+│    "goal_achieved": False                                                   │
+│  }                                                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    4. AGENT NODE (First Call)                               │
+│  agent_node(state)                                                          │
+│                                                                             │
+│  • Create Azure OpenAI client (gpt-4o)                                      │
+│  • Build system prompt with context (goal, url, iteration)                  │
+│  • Add initial human message: "Execute this script and verify goal..."      │
+│  • Send to LLM with tools bound                                             │
+│                                                                             │
+│  LLM Response: "I'll execute the script first"                              │
+│  Tool Call: execute_script(script_code=..., url=..., iteration=1)           │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    5. TOOLS NODE - execute_script                           │
+│  tool_node(state) → execute_script()                                        │
+│                                                                             │
+│  BrowserManager.execute_script():                                           │
+│  ┌─────────────────────────────────────────────────────────────────────┐    │
+│  │ • Take screenshot: attempt_1_before.png                              │    │
+│  │ • Navigate to URL                                                    │    │
+│  │ • Parse script code with exec()                                      │    │
+│  │ • Call user's run(page) function                                     │    │
+│  │                                                                      │    │
+│  │ Script runs:                                                         │    │
+│  │   await page.wait_for_load_state("networkidle")  ✓                   │    │
+│  │   input_field = page.locator('.todo-input-that-does-not-exist')      │    │
+│  │   await input_field.fill('Test self-healing')   ❌ TIMEOUT!          │    │
+│  │                                                                      │    │
+│  │ Error caught: TimeoutError after 30s                                 │    │
+│  │ • Take screenshot: attempt_1_error.png                               │    │
+│  │ • Save DOM snapshot: attempt_1_error.html                            │    │
+│  │ • Extract failed selector from error message                         │    │
+│  │ • Build ErrorContext object                                          │    │
+│  └─────────────────────────────────────────────────────────────────────┘    │
+│                                                                             │
+│  Return: {status: "failed", error: {selector: ".todo-input-...", ...}}      │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    6. AGENT NODE (Analyzes Failure)                         │
+│  agent_node(state)                                                          │
+│                                                                             │
+│  LLM sees tool result: "Script failed - selector not found"                 │
+│                                                                             │
+│  LLM reasoning: "The selector '.todo-input-that-does-not-exist' failed.     │
+│  I need to analyze the page DOM to find the correct input element."         │
+│                                                                             │
+│  Tool Call: analyze_page_dom(max_elements=50)                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    7. TOOLS NODE - analyze_page_dom                         │
+│  BrowserManager.analyze_dom()                                               │
+│                                                                             │
+│  • Get page HTML content                                                    │
+│  • Parse with BeautifulSoup                                                 │
+│  • Find interactive elements (button, input, a, select, etc.)               │
+│  • Extract attributes for each element:                                     │
+│    - tag, id, classes, aria-label, role, text, placeholder                  │
+│  • Build suggested selectors for each element                               │
+│                                                                             │
+│  Return: {                                                                  │
+│    "element_count": 15,                                                     │
+│    "elements": [                                                            │
+│      {tag: "input", id: null, text: null, aria_label: null,                 │
+│       suggested_selector: "input.new-todo"},  ← THE CORRECT ONE!            │
+│      {tag: "button", text: "Clear completed", ...},                         │
+│      ...                                                                    │
+│    ]                                                                        │
+│  }                                                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    8. AGENT NODE (Identifies Fix)                           │
+│  agent_node(state)                                                          │
+│                                                                             │
+│  LLM sees DOM analysis: "Found input.new-todo - this looks like the         │
+│  correct input field for adding todos."                                     │
+│                                                                             │
+│  LLM reasoning: "I should test this selector before modifying the script."  │
+│                                                                             │
+│  Tool Call: test_selector(selector="input.new-todo")                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    9. TOOLS NODE - test_selector                            │
+│  BrowserManager.test_selector("input.new-todo")                             │
+│                                                                             │
+│  • Use page.locator("input.new-todo")                                       │
+│  • Check if element exists: YES (count=1)                                   │
+│  • Check if visible: YES                                                    │
+│  • Check if enabled: YES                                                    │
+│  • Get element info (tag, text, aria-label)                                 │
+│                                                                             │
+│  Return: {                                                                  │
+│    "selector": "input.new-todo",                                            │
+│    "found": true,                                                           │
+│    "element_count": 1,                                                      │
+│    "is_visible": true,                                                      │
+│    "is_enabled": true                                                       │
+│  }                                                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   10. AGENT NODE (Applies Fix)                              │
+│  agent_node(state)                                                          │
+│                                                                             │
+│  LLM sees: "Selector works! Now I'll modify the script."                    │
+│                                                                             │
+│  Tool Call: modify_script(                                                  │
+│    original_script=<current_script>,                                        │
+│    old_code="page.locator('.todo-input-that-does-not-exist')",              │
+│    new_code="page.locator('input.new-todo')",                               │
+│    explanation="Fix broken selector to use correct input field"             │
+│  )                                                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   11. TOOLS NODE - modify_script                            │
+│  modify_script() tool                                                       │
+│                                                                             │
+│  • Find old_code in original_script: FOUND                                  │
+│  • Replace with new_code                                                    │
+│  • Validate syntax with ast.parse(): VALID                                  │
+│  • Check for dangerous patterns (os., subprocess., etc.): SAFE              │
+│                                                                             │
+│  Return: {                                                                  │
+│    "success": true,                                                         │
+│    "modified_script": "<script with fixed selector>",                       │
+│    "explanation": "Fix broken selector..."                                  │
+│  }                                                                          │
+│                                                                             │
+│  ★ STATE UPDATE: current_script = modified_script                           │
+│  ★ Console: "[green]Script modified: Fix broken selector...[/green]"        │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   12. AGENT NODE (Re-executes)                              │
+│  agent_node(state)                                                          │
+│                                                                             │
+│  LLM: "Script modified. Let me execute it again to verify the fix."         │
+│                                                                             │
+│  Tool Call: execute_script(                                                 │
+│    script_code=<MODIFIED script with input.new-todo>,                       │
+│    url="https://demo.playwright.dev/todomvc",                               │
+│    iteration=1                                                              │
+│  )                                                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   13. TOOLS NODE - execute_script (SUCCESS!)                │
+│  BrowserManager.execute_script()                                            │
+│                                                                             │
+│  ┌─────────────────────────────────────────────────────────────────────┐    │
+│  │ • Take screenshot: attempt_1_before.png (overwritten)               │    │
+│  │ • Navigate to URL                                                   │    │
+│  │ • Execute modified script:                                          │    │
+│  │                                                                     │    │
+│  │   await page.wait_for_load_state("networkidle")  ✓                  │    │
+│  │   input_field = page.locator('input.new-todo')   ✓ FOUND!           │    │
+│  │   await input_field.fill('Test self-healing')    ✓                  │    │
+│  │   await input_field.press('Enter')               ✓                  │    │
+│  │   items = await page.locator('.todo-list li')... ✓                  │    │
+│  │   return items[-1]                               ✓                  │    │
+│  │                                                                     │    │
+│  │ • Take screenshot: attempt_1_after.png                              │    │
+│  │ • Capture visible text from page                                    │    │
+│  └─────────────────────────────────────────────────────────────────────┘    │
+│                                                                             │
+│  Return: {status: "success", return_value: "Test self-healing", ...}        │
+│  Console: "[green]Script executed successfully[/green]"                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   14. AGENT NODE (Validates Goal)                           │
+│  agent_node(state)                                                          │
+│                                                                             │
+│  LLM sees: "Script executed successfully! Return value: 'Test self-healing' │
+│  The todo item was added to the list."                                      │
+│                                                                             │
+│  LLM response (no tool calls):                                              │
+│  "The goal has been achieved! The script successfully:                      │
+│   1. Navigated to the TodoMVC app                                           │
+│   2. Located the correct input field using 'input.new-todo'                 │
+│   3. Added the todo item 'Test self-healing'                                │
+│   4. Verified the item appears in the todo list                             │
+│                                                                             │
+│   Task completed successfully."                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   15. CHECK_GOAL NODE                                       │
+│  check_goal_node(state)                                                     │
+│                                                                             │
+│  • Scan last AI message for success phrases                                 │
+│  • Found: "goal has been achieved", "successfully", "completed"             │
+│                                                                             │
+│  Console: "[bold green]✓ Goal achieved![/bold green]"                       │
+│                                                                             │
+│  Return: {goal_achieved: True, iteration: 2}                                │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   16. ROUTING → END                                         │
+│  after_check_goal(state)                                                    │
+│                                                                             │
+│  • goal_achieved = True → Route to END                                      │
+│  • Graph execution terminates                                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   17. REPORT GENERATION                                     │
+│  PlaywrightHealingAgent.run() continues                                     │
+│                                                                             │
+│  Build FullReport:                                                          │
+│  {                                                                          │
+│    "task_id": "20260129_144118",                                            │
+│    "goal_achieved": true,                                                   │
+│    "total_iterations": 2,                                                   │
+│    "duration_ms": 85000,                                                    │
+│    "original_script": "<broken script>",                                    │
+│    "final_script": "<healed script>",                                       │
+│    "modifications": [{explanation: "Fix broken selector...", ...}],         │
+│    "screenshots": ["attempt_1_before.png", "attempt_1_after.png", ...],     │
+│    "dom_snapshots": ["attempt_1_error.html"]                                │
+│  }                                                                          │
+│                                                                             │
+│  Save files:                                                                │
+│  • reports/2026-01-29_144118/report.json                                    │
+│  • reports/2026-01-29_144118/final_script.py  ← HEALED SCRIPT               │
+│  • reports/2026-01-29_144118/original_script.py                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                   18. CLEANUP & OUTPUT                                      │
+│                                                                             │
+│  • browser_manager.stop() → Close browser                                   │
+│  • Print success panel:                                                     │
+│    ╭───────────── Success ─────────────╮                                    │
+│    │ ✓ Goal Achieved!                  │                                    │
+│    │                                   │                                    │
+│    │ Iterations: 2                     │                                    │
+│    │ Duration: 85000ms                 │                                    │
+│    │ Report: reports\2026-01-29_144118 │                                    │
+│    ╰───────────────────────────────────╯                                    │
+│                                                                             │
+│  • Return exit code 0                                                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### Summary of the Flow
+
+| Step | Component | What Happens |
+|------|-----------|--------------|
+| 1-2 | CLI / Browser | Initialize, start headed browser |
+| 3 | LangGraph | Create state graph with initial state |
+| 4 | Agent | LLM decides to execute script first |
+| 5 | Tools | Script runs → **FAILS** (bad selector) |
+| 6 | Agent | LLM analyzes error, decides to check DOM |
+| 7 | Tools | `analyze_page_dom` returns all interactive elements |
+| 8 | Agent | LLM finds `input.new-todo`, decides to test it |
+| 9 | Tools | `test_selector` confirms it works |
+| 10 | Agent | LLM decides to patch the script |
+| 11 | Tools | `modify_script` replaces bad selector with good one |
+| 12 | Agent | LLM decides to re-execute |
+| 13 | Tools | Script runs → **SUCCESS!** |
+| 14 | Agent | LLM confirms goal achieved |
+| 15 | Check | Detects success phrases in LLM response |
+| 16 | Router | Ends the graph execution |
+| 17-18 | Report | Save report, final script, close browser |
+
+---
+
+### Key Files Generated
+
+```
+reports/2026-01-29_144118/
+├── report.json           # Full execution history
+├── original_script.py    # The broken input script
+├── final_script.py       # The HEALED script ✓
+├── screenshots/
+│   ├── attempt_1_before.png
+│   ├── attempt_1_after.png
+│   └── attempt_1_error.png
+└── dom_snapshots/
+    └── attempt_1_error.html
+```
