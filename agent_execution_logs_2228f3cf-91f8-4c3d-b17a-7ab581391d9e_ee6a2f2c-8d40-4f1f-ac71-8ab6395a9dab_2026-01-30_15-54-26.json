@@ -1,0 +1,2300 @@
+{
+  "exportedAt": "2026-01-30T10:24:26.538Z",
+  "totalLogs": 275,
+  "logs": [
+    {
+      "eventId": "39467157662427433770029020272917216957542156423261061120",
+      "ingestionTime": 1769768566579,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "START RequestId: 98b387eb-9e1f-411e-9210-b13e94c26075 Version: 1\n",
+      "timestamp": "2026-01-30T15:52:37.556+05:30",
+      "timestampEpoch": 1769768557556
+    },
+    {
+      "eventId": "39467157665393432881433593150741467487804388503556456449",
+      "ingestionTime": 1769768566579,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": {
+        "level": "INFO",
+        "location": "initialize_mcp_client:64",
+        "message": "Configured MCP server: https://9bbca2f59a02.ngrok-free.app/mcp (transport: streamable_http)",
+        "timestamp": "2026-01-30 10:22:37,689+0000",
+        "service": "fs-prod-s-2228fee6a2f2c-8d40-4f1f-ac71-8ab6395a9dab",
+        "correlation_id": "83be1ce5-52da-41aa-8de8-b31c84033a01",
+        "taskName": "Task-1453",
+        "xray_trace_id": "1-697c866c-04d754654e73b47d41f0734c",
+        "current_span_id": "25318a0ce8876bbe"
+      },
+      "timestamp": "2026-01-30T15:52:37.689+05:30",
+      "timestampEpoch": 1769768557689
+    },
+    {
+      "eventId": "39467157708835284528171247030453046682923396717206306818",
+      "ingestionTime": 1769768566579,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": {
+        "level": "INFO",
+        "location": "initialize_mcp_client:75",
+        "message": "Successfully initialized 22 MCP tools",
+        "timestamp": "2026-01-30 10:22:39,637+0000",
+        "service": "fs-prod-s-2228fee6a2f2c-8d40-4f1f-ac71-8ab6395a9dab",
+        "correlation_id": "83be1ce5-52da-41aa-8de8-b31c84033a01",
+        "taskName": "Task-1453",
+        "xray_trace_id": "1-697c866c-04d754654e73b47d41f0734c",
+        "current_span_id": "25318a0ce8876bbe"
+      },
+      "timestamp": "2026-01-30T15:52:39.637+05:30",
+      "timestampEpoch": 1769768559637
+    },
+    {
+      "eventId": "39467157708835284528171247030453046682923396717206306819",
+      "ingestionTime": 1769768566579,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": {
+        "level": "INFO",
+        "location": "create_mcp_tools:122",
+        "message": "MCP tools available: browser_close, browser_resize, browser_console_messages, browser_handle_dialog, browser_evaluate, browser_file_upload, browser_fill_form, browser_install, browser_press_key, browser_type, browser_navigate, browser_navigate_back, browser_network_requests, browser_run_code, browser_take_screenshot, browser_snapshot, browser_click, browser_drag, browser_hover, browser_select_option, browser_tabs, browser_wait_for",
+        "timestamp": "2026-01-30 10:22:39,637+0000",
+        "service": "fs-prod-s-2228fee6a2f2c-8d40-4f1f-ac71-8ab6395a9dab",
+        "correlation_id": "83be1ce5-52da-41aa-8de8-b31c84033a01",
+        "taskName": "Task-1453",
+        "xray_trace_id": "1-697c866c-04d754654e73b47d41f0734c",
+        "current_span_id": "25318a0ce8876bbe"
+      },
+      "timestamp": "2026-01-30T15:52:39.637+05:30",
+      "timestampEpoch": 1769768559637
+    },
+    {
+      "eventId": "39467158614423945550102791613541276932699156991792971776",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": {
+        "level": "ERROR",
+        "location": "log:121",
+        "message": "An unexpected error occurred",
+        "timestamp": "2026-01-30 10:23:20,245+0000",
+        "service": "fs-prod-s-2228fee6a2f2c-8d40-4f1f-ac71-8ab6395a9dab",
+        "correlation_id": "83be1ce5-52da-41aa-8de8-b31c84033a01",
+        "taskName": "Task-1446",
+        "details": {
+          "stringified": "### Error\nError: Ref e17 not found in the current page snapshot. Try capturing new snapshot."
+        },
+        "metadata": {
+          "exception": "ToolException('### Error\\nError: Ref e17 not found in the current page snapshot. Try capturing new snapshot.')",
+          "stack_trace": [
+            "<FrameSummary file /var/task/starlette/middleware/errors.py, line 164 in __call__>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 191 in __call__>",
+            "<FrameSummary file /var/lang/lib/python3.12/contextlib.py, line 158 in __exit__>",
+            "<FrameSummary file /var/task/starlette/_utils.py, line 85 in collapse_excgroups>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 193 in __call__>",
+            "<FrameSummary file /var/task/agents_toolkit/fast_api_middlewares/fab_tune_logs_middleware.py, line 215 in dispatch>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 168 in call_next>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 144 in coro>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 191 in __call__>",
+            "<FrameSummary file /var/lang/lib/python3.12/contextlib.py, line 158 in __exit__>",
+            "<FrameSummary file /var/task/starlette/_utils.py, line 85 in collapse_excgroups>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 193 in __call__>",
+            "<FrameSummary file /var/task/agents_toolkit/fast_api_middlewares/otel_middleware.py, line 70 in dispatch>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 168 in call_next>",
+            "<FrameSummary file /var/task/starlette/middleware/base.py, line 144 in coro>",
+            "<FrameSummary file /var/task/starlette/middleware/exceptions.py, line 63 in __call__>",
+            "<FrameSummary file /var/task/starlette/_exception_handler.py, line 53 in wrapped_app>",
+            "<FrameSummary file /var/task/starlette/_exception_handler.py, line 42 in wrapped_app>",
+            "<FrameSummary file /var/task/fastapi/middleware/asyncexitstack.py, line 18 in __call__>",
+            "<FrameSummary file /var/task/starlette/routing.py, line 716 in __call__>",
+            "<FrameSummary file /var/task/starlette/routing.py, line 736 in app>",
+            "<FrameSummary file /var/task/starlette/routing.py, line 290 in handle>",
+            "<FrameSummary file /var/task/fastapi/routing.py, line 115 in app>",
+            "<FrameSummary file /var/task/starlette/_exception_handler.py, line 53 in wrapped_app>",
+            "<FrameSummary file /var/task/starlette/_exception_handler.py, line 42 in wrapped_app>",
+            "<FrameSummary file /var/task/fastapi/routing.py, line 101 in app>",
+            "<FrameSummary file /var/task/fastapi/routing.py, line 355 in app>",
+            "<FrameSummary file /var/task/fastapi/routing.py, line 243 in run_endpoint_function>",
+            "<FrameSummary file /var/task/handlers/send_message/handler.py, line 379 in send_message>",
+            "<FrameSummary file /var/task/chat/agent.py, line 398 in execute_chat_flow>",
+            "<FrameSummary file /var/task/chat/agent.py, line 248 in generate_for_langgraph_chat>",
+            "<FrameSummary file /var/task/langgraph/pregel/main.py, line 3161 in ainvoke>",
+            "<FrameSummary file /var/task/langgraph/pregel/main.py, line 2974 in astream>",
+            "<FrameSummary file /var/task/langgraph/pregel/_runner.py, line 304 in atick>",
+            "<FrameSummary file /var/task/langgraph/pregel/_retry.py, line 138 in arun_with_retry>",
+            "<FrameSummary file /var/task/langgraph/_internal/_runnable.py, line 705 in ainvoke>",
+            "<FrameSummary file /var/task/langgraph/_internal/_runnable.py, line 473 in ainvoke>",
+            "<FrameSummary file /var/task/chat/langgraph_agent/nodes/tools.py, line 36 in tools_node>",
+            "<FrameSummary file /var/task/langchain_core/tools/structured.py, line 67 in ainvoke>",
+            "<FrameSummary file /var/task/langchain_core/tools/base.py, line 642 in ainvoke>",
+            "<FrameSummary file /var/task/langchain_core/tools/base.py, line 1117 in arun>",
+            "<FrameSummary file /var/task/langchain_core/tools/base.py, line 1083 in arun>",
+            "<FrameSummary file /var/task/langchain_core/tools/structured.py, line 121 in _arun>",
+            "<FrameSummary file /var/task/langchain_mcp_adapters/tools.py, line 414 in call_tool>",
+            "<FrameSummary file /var/task/langchain_mcp_adapters/tools.py, line 189 in _convert_call_tool_result>"
+          ],
+          "request_id": "98b387eb-9e1f-411e-9210-b13e94c26075",
+          "correlation_id": "83be1ce5-52da-41aa-8de8-b31c84033a01"
+        },
+        "xray_trace_id": "1-697c866c-04d754654e73b47d41f0734c"
+      },
+      "timestamp": "2026-01-30T15:53:20.245+05:30",
+      "timestampEpoch": 1769768600245
+    },
+    {
+      "eventId": "39467158614446246295301322236682812650971805353298952193",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "INFO:     54.152.125.10:0 - \"POST /send_message HTTP/1.1\" 500 Internal Server Error\n",
+      "timestamp": "2026-01-30T15:53:20.246+05:30",
+      "timestampEpoch": 1769768600246
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462594",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "ERROR:    Exception in ASGI application\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462595",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "+ Exception Group Traceback (most recent call last):\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462596",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_utils.py\", line 79, in collapse_excgroups\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462597",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     yield\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462598",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 192, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462599",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     async with anyio.create_task_group() as task_group:\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462600",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462601",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/anyio/_backends/_asyncio.py\", line 783, in __aexit__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462602",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise BaseExceptionGroup(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462603",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "| ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462604",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "+-+---------------- 1 ----------------\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462605",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "| Traceback (most recent call last):\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462606",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/uvicorn/protocols/http/h11_impl.py\", line 410, in run_asgi\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462607",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     result = await app(  # type: ignore[func-returns-value]\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462608",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462609",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/uvicorn/middleware/proxy_headers.py\", line 60, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462610",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await self.app(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462611",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462612",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/fastapi/applications.py\", line 1135, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462613",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await super().__call__(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462614",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/applications.py\", line 107, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462615",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.middleware_stack(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462616",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/errors.py\", line 186, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462617",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462618",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/errors.py\", line 164, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462619",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.app(scope, receive, _send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462620",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 191, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462621",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     with recv_stream, send_stream, collapse_excgroups():\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462622",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                                    ^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462623",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/lang/lib/python3.12/contextlib.py\", line 158, in __exit__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462624",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     self.gen.throw(value)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462625",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_utils.py\", line 85, in collapse_excgroups\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462626",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462627",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 193, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462628",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     response = await self.dispatch_func(request, call_next)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462629",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462630",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/agents_toolkit/fast_api_middlewares/fab_tune_logs_middleware.py\", line 215, in dispatch\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462631",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     response = await call_next(request)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462632",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462633",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 168, in call_next\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462634",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise app_exc from app_exc.__cause__ or app_exc.__context__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462635",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 144, in coro\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462636",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.app(scope, receive_or_disconnect, send_no_error)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462637",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 191, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462638",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     with recv_stream, send_stream, collapse_excgroups():\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462639",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                                    ^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462640",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/lang/lib/python3.12/contextlib.py\", line 158, in __exit__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462641",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     self.gen.throw(value)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462642",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_utils.py\", line 85, in collapse_excgroups\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462643",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462644",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 193, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462645",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     response = await self.dispatch_func(request, call_next)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462646",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462647",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/agents_toolkit/fast_api_middlewares/otel_middleware.py\", line 70, in dispatch\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462648",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     response = await call_next(request)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462649",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462650",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 168, in call_next\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462651",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise app_exc from app_exc.__cause__ or app_exc.__context__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462652",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/base.py\", line 144, in coro\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462653",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.app(scope, receive_or_disconnect, send_no_error)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462654",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/middleware/exceptions.py\", line 63, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462655",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462656",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_exception_handler.py\", line 53, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462657",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462658",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_exception_handler.py\", line 42, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462659",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await app(scope, receive, sender)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462660",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/fastapi/middleware/asyncexitstack.py\", line 18, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462661",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.app(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462662",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/routing.py\", line 716, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462663",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.middleware_stack(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462664",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/routing.py\", line 736, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462665",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await route.handle(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462666",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/routing.py\", line 290, in handle\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462667",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await self.app(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462668",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/fastapi/routing.py\", line 115, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462669",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await wrap_app_handling_exceptions(app, request)(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462670",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_exception_handler.py\", line 53, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462671",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462672",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/starlette/_exception_handler.py\", line 42, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462673",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await app(scope, receive, sender)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462674",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/fastapi/routing.py\", line 101, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462675",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     response = await f(request)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462676",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462677",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/fastapi/routing.py\", line 355, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462678",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raw_response = await run_endpoint_function(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462679",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462680",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/fastapi/routing.py\", line 243, in run_endpoint_function\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462681",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await dependant.call(**values)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462682",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462683",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/handlers/send_message/handler.py\", line 379, in send_message\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462684",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await execute_chat_flow(chatflow_input)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462685",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462686",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/chat/agent.py\", line 398, in execute_chat_flow\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462687",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     message_payload = await generate_for_langgraph_chat(input, correlation_id, logger)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462688",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462689",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/chat/agent.py\", line 248, in generate_for_langgraph_chat\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462690",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     state = await agent.ainvoke(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462691",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|             ^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462692",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langgraph/pregel/main.py\", line 3161, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462693",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     async for chunk in self.astream(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462694",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langgraph/pregel/main.py\", line 2974, in astream\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462695",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     async for _ in runner.atick(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462696",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langgraph/pregel/_runner.py\", line 304, in atick\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462697",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     await arun_with_retry(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462698",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langgraph/pregel/_retry.py\", line 138, in arun_with_retry\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462699",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await task.proc.ainvoke(task.input, config)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462700",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462701",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langgraph/_internal/_runnable.py\", line 705, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462702",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     input = await asyncio.create_task(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462703",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|             ^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462704",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langgraph/_internal/_runnable.py\", line 473, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462705",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     ret = await self.afunc(*args, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462706",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462707",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/chat/langgraph_agent/nodes/tools.py\", line 36, in tools_node\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462708",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     tool_message = cast(ToolMessage, await tool_to_invoke.ainvoke(tool_call))\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462709",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462710",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_core/tools/structured.py\", line 67, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462711",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await super().ainvoke(input, config, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462712",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462713",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_core/tools/base.py\", line 642, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462714",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await self.arun(tool_input, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462715",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462716",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_core/tools/base.py\", line 1117, in arun\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462717",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise error_to_raise\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462718",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_core/tools/base.py\", line 1083, in arun\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462719",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     response = await coro_with_context(coro, context)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462720",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462721",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_core/tools/structured.py\", line 121, in _arun\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462722",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return await self.coroutine(*args, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462723",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462724",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_mcp_adapters/tools.py\", line 414, in call_tool\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462725",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     return _convert_call_tool_result(call_tool_result)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462726",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462727",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|   File \"/var/task/langchain_mcp_adapters/tools.py\", line 189, in _convert_call_tool_result\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462728",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "|     raise ToolException(error_msg)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462729",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "| langchain_core.tools.base.ToolException: ### Error\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462730",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "| Error: Ref e17 not found in the current page snapshot. Try capturing new snapshot.\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462731",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "| During task with name 'tools' and id 'c2870211-3803-2283-946a-b6274cac0908'\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462732",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "+------------------------------------\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462733",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "The above exception was the direct cause of the following exception:\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462734",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "Traceback (most recent call last):\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462735",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/uvicorn/protocols/http/h11_impl.py\", line 410, in run_asgi\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462736",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "result = await app(  # type: ignore[func-returns-value]\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462737",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462738",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/uvicorn/middleware/proxy_headers.py\", line 60, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462739",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await self.app(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462740",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462741",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/fastapi/applications.py\", line 1135, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462742",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await super().__call__(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462743",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/applications.py\", line 107, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462744",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.middleware_stack(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462745",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/errors.py\", line 186, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462746",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462747",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/errors.py\", line 164, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462748",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.app(scope, receive, _send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462749",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 191, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462750",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "with recv_stream, send_stream, collapse_excgroups():\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462751",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462752",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/lang/lib/python3.12/contextlib.py\", line 158, in __exit__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462753",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "self.gen.throw(value)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462754",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/_utils.py\", line 85, in collapse_excgroups\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462755",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462756",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 193, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462757",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "response = await self.dispatch_func(request, call_next)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462758",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462759",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/agents_toolkit/fast_api_middlewares/fab_tune_logs_middleware.py\", line 215, in dispatch\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462760",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "response = await call_next(request)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462761",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462762",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 168, in call_next\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462763",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise app_exc from app_exc.__cause__ or app_exc.__context__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462764",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 144, in coro\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462765",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.app(scope, receive_or_disconnect, send_no_error)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462766",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 191, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462767",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "with recv_stream, send_stream, collapse_excgroups():\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462768",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462769",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/lang/lib/python3.12/contextlib.py\", line 158, in __exit__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462770",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "self.gen.throw(value)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462771",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/_utils.py\", line 85, in collapse_excgroups\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462772",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462773",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 193, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462774",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "response = await self.dispatch_func(request, call_next)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462775",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462776",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/agents_toolkit/fast_api_middlewares/otel_middleware.py\", line 70, in dispatch\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462777",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "response = await call_next(request)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462778",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462779",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 168, in call_next\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462780",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise app_exc from app_exc.__cause__ or app_exc.__context__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462781",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/base.py\", line 144, in coro\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462782",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.app(scope, receive_or_disconnect, send_no_error)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462783",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/middleware/exceptions.py\", line 63, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462784",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462785",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/_exception_handler.py\", line 53, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462786",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462787",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/_exception_handler.py\", line 42, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462788",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await app(scope, receive, sender)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462789",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/fastapi/middleware/asyncexitstack.py\", line 18, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462790",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.app(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462791",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/routing.py\", line 716, in __call__\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462792",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.middleware_stack(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462793",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/routing.py\", line 736, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462794",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await route.handle(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462795",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/routing.py\", line 290, in handle\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462796",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await self.app(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462797",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/fastapi/routing.py\", line 115, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462798",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await wrap_app_handling_exceptions(app, request)(scope, receive, send)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462799",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/_exception_handler.py\", line 53, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462800",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise exc\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462801",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/starlette/_exception_handler.py\", line 42, in wrapped_app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462802",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await app(scope, receive, sender)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462803",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/fastapi/routing.py\", line 101, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462804",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "response = await f(request)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462805",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462806",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/fastapi/routing.py\", line 355, in app\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462807",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raw_response = await run_endpoint_function(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462808",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462809",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/fastapi/routing.py\", line 243, in run_endpoint_function\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462810",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await dependant.call(**values)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462811",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462812",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/handlers/send_message/handler.py\", line 379, in send_message\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462813",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await execute_chat_flow(chatflow_input)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462814",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462815",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/chat/agent.py\", line 398, in execute_chat_flow\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462816",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "message_payload = await generate_for_langgraph_chat(input, correlation_id, logger)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462817",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462818",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/chat/agent.py\", line 248, in generate_for_langgraph_chat\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462819",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "state = await agent.ainvoke(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462820",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462821",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langgraph/pregel/main.py\", line 3161, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462822",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "async for chunk in self.astream(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462823",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langgraph/pregel/main.py\", line 2974, in astream\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462824",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "async for _ in runner.atick(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462825",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langgraph/pregel/_runner.py\", line 304, in atick\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462826",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "await arun_with_retry(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462827",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langgraph/pregel/_retry.py\", line 138, in arun_with_retry\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462828",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await task.proc.ainvoke(task.input, config)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462829",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462830",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langgraph/_internal/_runnable.py\", line 705, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462831",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "input = await asyncio.create_task(\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462832",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462833",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langgraph/_internal/_runnable.py\", line 473, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462834",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "ret = await self.afunc(*args, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462835",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462836",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/chat/langgraph_agent/nodes/tools.py\", line 36, in tools_node\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462837",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "tool_message = cast(ToolMessage, await tool_to_invoke.ainvoke(tool_call))\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462838",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462839",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_core/tools/structured.py\", line 67, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462840",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await super().ainvoke(input, config, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462841",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462842",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_core/tools/base.py\", line 642, in ainvoke\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462843",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await self.arun(tool_input, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462844",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462845",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_core/tools/base.py\", line 1117, in arun\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462846",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise error_to_raise\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462847",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_core/tools/base.py\", line 1083, in arun\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462848",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "response = await coro_with_context(coro, context)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462849",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462850",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_core/tools/structured.py\", line 121, in _arun\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462851",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return await self.coroutine(*args, **kwargs)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462852",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462853",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_mcp_adapters/tools.py\", line 414, in call_tool\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462854",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "return _convert_call_tool_result(call_tool_result)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462855",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462856",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "File \"/var/task/langchain_mcp_adapters/tools.py\", line 189, in _convert_call_tool_result\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462857",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "raise ToolException(error_msg)\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462858",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "langchain_core.tools.base.ToolException: ### Error\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462859",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "Error: Ref e17 not found in the current page snapshot. Try capturing new snapshot.\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615003764925264587815221205607788014390948462860",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "During task with name 'tools' and id 'c2870211-3803-2283-946a-b6274cac0908'\n",
+      "timestamp": "2026-01-30T15:53:20.271+05:30",
+      "timestampEpoch": 1769768600271
+    },
+    {
+      "eventId": "39467158615338276103242547162344241381877739813538169101",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "END RequestId: 98b387eb-9e1f-411e-9210-b13e94c26075\n",
+      "timestamp": "2026-01-30T15:53:20.286+05:30",
+      "timestampEpoch": 1769768600286
+    },
+    {
+      "eventId": "39467158615338276103242547162344241381877739813538169102",
+      "ingestionTime": 1769768609266,
+      "logStreamName": "2026/01/30/[1]59d1cb5545684105976fbdbb044b8943",
+      "message": "REPORT RequestId: 98b387eb-9e1f-411e-9210-b13e94c26075\tDuration: 42729.36 ms\tBilled Duration: 42730 ms\tMemory Size: 512 MB\tMax Memory Used: 390 MB\t\nXRAY TraceId: 1-697c866c-04d754654e73b47d41f0734c\tSegmentId: b57f8639dc74d244\tSampled: true\t\n",
+      "timestamp": "2026-01-30T15:53:20.286+05:30",
+      "timestampEpoch": 1769768600286
+    }
+  ]
+}
